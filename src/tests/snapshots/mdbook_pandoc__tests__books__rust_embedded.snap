@@ -1,12 +1,19 @@
 ---
 source: src/tests/books.rs
 expression: logs
-snapshot_kind: text
 ---
  INFO mdbook_driver::mdbook: Running the pandoc backend
  INFO mdbook_pandoc::pandoc::renderer: Running pandoc
-[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font NotoSerif:mode=node;script=l
+[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ✘ (U+2718) (U+2718) in font "name:Noto Serif:mode=node;s
  INFO mdbook_pandoc::pandoc::renderer: Wrote output to book/pdf/book.pdf

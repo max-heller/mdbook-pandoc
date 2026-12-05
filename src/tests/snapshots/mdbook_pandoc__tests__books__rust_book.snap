@@ -1,7 +1,6 @@
 ---
 source: src/tests/books.rs
 expression: logs
-snapshot_kind: text
 ---
  INFO mdbook_driver::mdbook: Running the pandoc backend
  INFO mdbook_pandoc::preprocess: Failed to resolve link '../std/prelude/index.html' in chapter 'ch02-00-guessing-game-tutorial.md', linking to hosted HTML book at 'https://doc.rust-lang.org/book/../std/prelude/index.html'
@@ -39,45 +38,155 @@ snapshot_kind: text
  INFO mdbook_pandoc::preprocess: Failed to resolve link '../reference/items/unions.html' in chapter 'appendix-01-keywords.md', linking to hosted HTML book at 'https://doc.rust-lang.org/book/../reference/items/unions.html'
  INFO mdbook_pandoc::preprocess: Failed to resolve link '../std/index.html' in chapter 'appendix-03-derivable-traits.md', linking to hosted HTML book at 'https://doc.rust-lang.org/book/../std/index.html'
  INFO mdbook_pandoc::pandoc::renderer: Running pandoc
-[WARNING] Missing character: There is no ש (U+05E9) (U+05E9) in font NotoSansMono:mode=node;script
-[WARNING] Missing character: There is no ל (U+05DC) (U+05DC) in font NotoSansMono:mode=node;script
-[WARNING] Missing character: There is no ו (U+05D5) (U+05D5) in font NotoSansMono:mode=node;script
-[WARNING] Missing character: There is no ם (U+05DD) (U+05DD) in font NotoSansMono:mode=node;script
-[WARNING] Missing character: There is no न (U+0928) (U+0928) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no म (U+092E) (U+092E) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no स (U+0938) (U+0938) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no त (U+0924) (U+0924) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no े (U+0947) (U+0947) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no न (U+0928) (U+0928) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no म (U+092E) (U+092E) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no स (U+0938) (U+0938) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no त (U+0924) (U+0924) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no े (U+0947) (U+0947) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no न (U+0928) (U+0928) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no म (U+092E) (U+092E) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no स (U+0938) (U+0938) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no त (U+0924) (U+0924) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no े (U+0947) (U+0947) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no न (U+0928) (U+0928) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no म (U+092E) (U+092E) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no स (U+0938) (U+0938) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no त (U+0924) (U+0924) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no े (U+0947) (U+0947) in font NotoSansMono:mode=node;scrip
-[WARNING] Missing character: There is no ह (U+0939) (U+0939) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no ि (U+093F) (U+093F) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no ं (U+0902) (U+0902) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no द (U+0926) (U+0926) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no ी (U+0940) (U+0940) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no ไ (U+0E44) (U+0E44) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no ท (U+0E17) (U+0E17) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no ย (U+0E22) (U+0E22) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no ব (U+09AC) (U+09AC) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no া (U+09BE) (U+09BE) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no ং (U+0982) (U+0982) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no ল (U+09B2) (U+09B2) in font NotoSerif:mode=node;script=l
-[WARNING] Missing character: There is no া (U+09BE) (U+09BE) in font NotoSerif:mode=node;script=l
+[WARNING] Missing character: There is no ש (U+05E9) (U+05E9) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ל (U+05DC) (U+05DC) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ו (U+05D5) (U+05D5) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ם (U+05DD) (U+05DD) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ש (U+05E9) (U+05E9) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ל (U+05DC) (U+05DC) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ו (U+05D5) (U+05D5) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ם (U+05DD) (U+05DD) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ש (U+05E9) (U+05E9) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ל (U+05DC) (U+05DC) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ו (U+05D5) (U+05D5) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ם (U+05DD) (U+05DD) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ש (U+05E9) (U+05E9) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ל (U+05DC) (U+05DC) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ו (U+05D5) (U+05D5) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no ם (U+05DD) (U+05DD) in font "name:Noto Sans Mono:mode=nod
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no न (U+0928) (U+0928) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no म (U+092E) (U+092E) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no स (U+0938) (U+0938) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ् (U+094D) (U+094D) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no त (U+0924) (U+0924) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no े (U+0947) (U+0947) in font "name:Noto Sans Mono:mode=no
+[WARNING] Missing character: There is no ह (U+0939) (U+0939) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ि (U+093F) (U+093F) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ं (U+0902) (U+0902) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no द (U+0926) (U+0926) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ी (U+0940) (U+0940) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ह (U+0939) (U+0939) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ि (U+093F) (U+093F) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ं (U+0902) (U+0902) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no द (U+0926) (U+0926) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ी (U+0940) (U+0940) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ไ (U+0E44) (U+0E44) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ท (U+0E17) (U+0E17) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ย (U+0E22) (U+0E22) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ไ (U+0E44) (U+0E44) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ท (U+0E17) (U+0E17) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ย (U+0E22) (U+0E22) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ব (U+09AC) (U+09AC) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no া (U+09BE) (U+09BE) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ং (U+0982) (U+0982) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ল (U+09B2) (U+09B2) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no া (U+09BE) (U+09BE) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ব (U+09AC) (U+09AC) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no া (U+09BE) (U+09BE) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ং (U+0982) (U+0982) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ল (U+09B2) (U+09B2) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no া (U+09BE) (U+09BE) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ह (U+0939) (U+0939) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ि (U+093F) (U+093F) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ं (U+0902) (U+0902) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no द (U+0926) (U+0926) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ी (U+0940) (U+0940) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ไ (U+0E44) (U+0E44) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ท (U+0E17) (U+0E17) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ย (U+0E22) (U+0E22) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ব (U+09AC) (U+09AC) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no া (U+09BE) (U+09BE) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ং (U+0982) (U+0982) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no ল (U+09B2) (U+09B2) in font "name:Noto Serif:mode=node;s
+[WARNING] Missing character: There is no া (U+09BE) (U+09BE) in font "name:Noto Serif:mode=node;s
  INFO mdbook_pandoc::pandoc::renderer: Wrote output to book/pdf/book.pdf
