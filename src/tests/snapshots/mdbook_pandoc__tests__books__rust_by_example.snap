@@ -1,7 +1,6 @@
 ---
 source: src/tests/books.rs
 expression: logs
-snapshot_kind: text
 ---
  WARN mdbook_driver: The command `mdbook-gettext` for preprocessor `gettext` was not found, but is marked as optional.
  INFO mdbook_driver::mdbook: Running the pandoc backend
@@ -10,6 +9,16 @@ snapshot_kind: text
   `book__pdf__src__std__result__question_mark.md' on $PAGE
   undefined on input $LINE.
 [WARNING] [makePDF] LaTeX Warning: There were undefined references.
-[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font NotoSerif:mode=node;script
-[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font NotoSerif:mode=node;script
+[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font "name:Noto Serif:mode=node
+[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font "name:Noto Serif:mode=node
+[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font "name:Noto Serif:mode=node
+[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font "name:Noto Serif:mode=node
+[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font "name:Noto Serif:mode=node
+[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font "name:Noto Serif:mode=node
+[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font "name:Noto Serif:mode=node
+[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font "name:Noto Serif:mode=node
+[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font "name:Noto Serif:mode=node
+[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font "name:Noto Serif:mode=node
+[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font "name:Noto Serif:mode=node
+[WARNING] Missing character: There is no 🛈 (U+1F6C8) (U+1F6C8) in font "name:Noto Serif:mode=node
  INFO mdbook_pandoc::pandoc::renderer: Wrote output to book/pdf/book.pdf

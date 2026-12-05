@@ -826,7 +826,7 @@ impl<'book, 'preprocessor> PreprocessChapter<'book, 'preprocessor> {
         // Consume iterator to finish checking for long rows
         rows.for_each(|_| ());
         let total_width = column_widths().sum::<usize>() as f64;
-        column_widths().map(move |width| wide.then(|| ColWidth(width as f64 / total_width)))
+        column_widths().map(move |width| wide.then_some(ColWidth(width as f64 / total_width)))
     }
 
     fn preprocess(mut self, writer: impl io::Write) -> anyhow::Result<()> {
