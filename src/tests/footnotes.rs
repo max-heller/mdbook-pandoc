@@ -10,11 +10,11 @@ fn footnotes() {
         .chapter(Chapter::new(
             "",
             indoc! {"
-                    hello[^1] world
+                hello[^1] world
 
-                    [^1]: a footnote containing another footnote[^2]
-                    [^2]: second footnote
-                "},
+                [^1]: a footnote containing another footnote[^2]
+                [^2]: second footnote
+            "},
             "chapter.md",
         ))
         .config(Config::latex())
@@ -25,7 +25,8 @@ fn footnotes() {
     │  INFO mdbook_pandoc::pandoc::renderer: Running pandoc
     │  INFO mdbook_pandoc::pandoc::renderer: Wrote output to book/latex/output.tex
     ├─ latex/output.tex
-    │ hello\footnote{a footnote containing another footnote\footnotemark{}} world
+    │ hello\footnote{a footnote containing another footnote\pandocfootnotemark{1}} world
+    │ \pandocfootnotetext{1}{second footnote}
     ├─ latex/src/chapter.md
     │ [Para [Str "hello", Note [Para [Str "a footnote containing another footnote", Note [Para [Str "second footnote"]]]], Str " world"]]
     "#);
@@ -50,6 +51,8 @@ fn footnote_cycle() {
     │ [^1]
     │ 
     │ [^1]: [^2]
+    │ 
+    │ [^2]:
     ");
 }
 
