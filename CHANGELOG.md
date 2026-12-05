@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.11.2] - 2026-12-05
+
+### Miscellaneous Tasks
+
+- Catch up with the latest Rust/TeX updates ([#236](https://github.com/max-heller/mdbook-pandoc/pull/236))
+- Upgrade `pandoc` used for tests to version 3.14 ([#237](https://github.com/max-heller/mdbook-pandoc/pull/237))
+
+
+
 ## [0.11.1] - 2026-06-27
 
 ### Bug Fixes
