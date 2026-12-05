@@ -17,7 +17,6 @@ include = ["/src", "!/src/tests", "/CHANGELOG.md", "/LICENSE-*", "/README.md"]
 aho-corasick = "1.0.0"
 anyhow = "1.0.47"
 base64 = { version = "0.23.0", default-features = false, features = ["alloc"] }
-chrono = { version = "0.4.24", default-features = false, features = ["clock"] }
 cssparser = "0.37.0"
 font-awesome-as-a-crate = "0.3.0"
 html5ever = "0.39.0"
