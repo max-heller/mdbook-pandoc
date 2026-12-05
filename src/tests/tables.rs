@@ -21,6 +21,7 @@ fn empty() {
     │  INFO mdbook_pandoc::pandoc::renderer: Running pandoc
     │  INFO mdbook_pandoc::pandoc::renderer: Wrote output to book/latex/output.tex
     ├─ latex/output.tex
+    │ {\def\LTcaptype{none} % do not increment counter
     │ \begin{longtable}[]{@{}ll@{}}
     │ \toprule\noalign{}
     │ Header1 & Header2 \\
@@ -29,6 +30,7 @@ fn empty() {
     │ \bottomrule\noalign{}
     │ \endlastfoot
     │ \end{longtable}
+    │ }
     ├─ latex/src/chapter.md
     │ [Table ("", [], []) (Caption Nothing []) [(AlignDefault, ColWidthDefault), (AlignDefault, ColWidthDefault)] (TableHead ("", [], []) [Row ("", [], []) [Cell ("", [], []) AlignDefault (RowSpan 1) (ColSpan 1) [Plain [Str "Header1"]], Cell ("", [], []) AlignDefault (RowSpan 1) (ColSpan 1) [Plain [Str "Header2"]]]]) [] (TableFoot ("", [], []) [])]
     "#);
@@ -54,6 +56,7 @@ fn basic() {
     │  INFO mdbook_pandoc::pandoc::renderer: Running pandoc
     │  INFO mdbook_pandoc::pandoc::renderer: Wrote output to book/latex/output.tex
     ├─ latex/output.tex
+    │ {\def\LTcaptype{none} % do not increment counter
     │ \begin{longtable}[]{@{}ll@{}}
     │ \toprule\noalign{}
     │ Header1 & Header2 \\
@@ -63,6 +66,7 @@ fn basic() {
     │ \endlastfoot
     │ abc & def \\
     │ \end{longtable}
+    │ }
     ├─ latex/src/chapter.md
     │ [Table ("", [], []) (Caption Nothing []) [(AlignDefault, ColWidthDefault), (AlignDefault, ColWidthDefault)] (TableHead ("", [], []) [Row ("", [], []) [Cell ("", [], []) AlignDefault (RowSpan 1) (ColSpan 1) [Plain [Str "Header1"]], Cell ("", [], []) AlignDefault (RowSpan 1) (ColSpan 1) [Plain [Str "Header2"]]]]) [(TableBody ("", [], []) (RowHeadColumns 0) [] [Row ("", [], []) [Cell ("", [], []) AlignDefault (RowSpan 1) (ColSpan 1) [Plain [Str "abc"]], Cell ("", [], []) AlignDefault (RowSpan 1) (ColSpan 1) [Plain [Str "def"]]]])] (TableFoot ("", [], []) [])]
     "#);
@@ -88,6 +92,7 @@ fn wide() {
     │  INFO mdbook_pandoc::pandoc::renderer: Running pandoc
     │  INFO mdbook_pandoc::pandoc::renderer: Wrote output to book/latex/output.tex
     ├─ latex/output.tex
+    │ {\def\LTcaptype{none} % do not increment counter
     │ \begin{longtable}[]{@{}
     │   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.0986}}
     │   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.9014}}@{}}
@@ -104,6 +109,7 @@ fn wide() {
     │ abc &
     │ long long long long long long long long long long long long long \\
     │ \end{longtable}
+    │ }
     ├─ latex/src/chapter.md
     │ [Table ("", [], []) (Caption Nothing []) [(AlignDefault, (ColWidth 0.09859154929577464)), (AlignLeft, (ColWidth 0.9014084507042254))] (TableHead ("", [], []) [Row ("", [], []) [Cell ("", [], []) AlignDefault (RowSpan 1) (ColSpan 1) [Plain [Str "Header1"]], Cell ("", [], []) AlignDefault (RowSpan 1) (ColSpan 1) [Plain [Str "Header2"]]]]) [(TableBody ("", [], []) (RowHeadColumns 0) [] [Row ("", [], []) [Cell ("", [], []) AlignDefault (RowSpan 1) (ColSpan 1) [Plain [Str "abc"]], Cell ("", [], []) AlignDefault (RowSpan 1) (ColSpan 1) [Plain [Str "long long long long long long long long long long long long long"]]]])] (TableFoot ("", [], []) [])]
     "#);

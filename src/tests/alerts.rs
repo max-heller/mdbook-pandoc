@@ -42,7 +42,7 @@ fn alerts() {
      │  INFO mdbook_pandoc::pandoc::renderer: Running pandoc
      │  INFO mdbook_pandoc::pandoc::renderer: Wrote output to book/markdown/book.md
      ├─ markdown/book.md
-    -│ > \[!NOTE\]  
+    -│ > \[!NOTE\]\
     +│ > [!NOTE]
      │ > Highlights information that users should take into account, even when skimming.
     ");
